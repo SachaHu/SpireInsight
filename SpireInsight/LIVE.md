@@ -1,10 +1,30 @@
 # 游戏内纯建议与 Steam 局后复盘
 
-## 这台电脑的现状
+## 首次从源码构建
 
-三项 Steam 工坊依赖已订阅、下载并通过文件检查。游戏 V2.3.4，ModTheSpire 3.30.3，BaseMod 5.56.0，CommunicationMod 1.2.1。使用游戏自带 Java 8 和 Eclipse ECJ 3.26.0 编译的专用 Advisor 在 private/steam-passive。独立 Python 3.14 环境使用 self-sts-engine 1.6.0+steam.1，铁甲战士使用本机 pi3c10。其他角色沿用上游规划器，不能套用铁甲模型结论。
+适用 Windows x64。已安装 **SpireInsight - Advice Only 1.2.2** 的用户可直接看下方的 F6 用法。首次安装先按[首页](../README.md)建立根目录的 Python 3.14 虚拟环境并安装 NumPy。下列命令从仓库根目录运行。
 
-本机 0.2.0-alpha.4 已升级至 SpireInsight - Advice Only 1.2.2。沿用已验证的 Steam Advisor 1.1.0 源码和引擎。启动器的安装检查会检查实际模组与本地模型。已安装的机器无需重新安装。新版没有代用户启动，实际渲染待试用。
+1. 安装 Steam 版《杀戮尖塔》一代，订阅 [ModTheSpire](https://steamcommunity.com/sharedfiles/filedetails/?id=1605060445)、[BaseMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1605833019) 和 [CommunicationMod](https://steamcommunity.com/sharedfiles/filedetails/?id=2131373661)。等待下载完成，使用 Play with Mods 初始化加载器，然后退出游戏和加载器。已核验组合为游戏 V2.3.4、ModTheSpire 3.30.3、BaseMod 5.56.0、CommunicationMod 1.2.1。
+2. 下载 [Steam Advisor 1.1.0 Windows 完整包](https://github.com/yuegu7800/Apotheosis-Steam-Advisor/releases/download/steam-v1.1.0/Apotheosis-Steam-Advisor-1.1.0-Windows.zip)，把包含 `steam-advisor`、`python`、`engine`、`models` 和 `setup_game.py` 的目录放在 `private/steam-advisor-1.1.0`。不要运行上游安装器。
+3. 将 [Eclipse ECJ 3.26.0](https://repo.maven.apache.org/maven2/org/eclipse/jdt/ecj/3.26.0/ecj-3.26.0.jar) 保存为 `private/ecj.jar`。构建脚本会核对编译器和上游文件摘要，调用游戏自带的 Java 8。
+4. 准备独立的 Steam 引擎并构建助手。下面的引擎安装命令仅用于首次准备空的 `private/steam-runtime`，请勿用离线版引擎替换它。
+
+~~~powershell
+$py = ".\.venv\Scripts\python.exe"
+$wheel = ".\private\steam-advisor-1.1.0\engine\wheels\self_sts_engine-1.6.0+steam.1-cp311-abi3-win_amd64.whl"
+& $py -m pip install --no-deps --target .\private\steam-runtime $wheel
+& $py -X utf8 -m SpireInsight.steam_setup prepare
+~~~
+
+`prepare` 在 `private/steam-passive` 中建立独立环境，定位游戏与工坊依赖，生成纯建议适配层并编译。成功后再执行以下检查。遇到版本、文件或摘要错误时先核对依赖，不要跳过校验。
+
+~~~powershell
+$steam = ".\private\steam-passive\.venv\Scripts\python.exe"
+& $steam -I -X utf8 private/steam-passive/steam-advisor/live.py --check-only
+& $steam -X utf8 -m SpireInsight.steam_setup stage
+~~~
+
+`stage` 在临时目录测试安装、检查和撤销。两项检查成功后，按下方「安装与启动」操作。请保留上述目录，已安装的模组运行时仍需读取工作区。
 
 ## F6 侧边聊天
 
@@ -31,11 +51,11 @@
 
 ## 首次体验
 
-若游戏仍在主菜单，请自行选择「继续」。出现「正在接入牌局」可手动完成当前选择。看到「AI 暂停」时请自行操作，不要为测试放弃旧局。结束后双击桌面「SpireInsight 试用版」，输入 3 查看真实记录。没有记录时不会显示演示局。完整铁甲模型体验建议等现有对局结束后用普通随机局。
+若游戏仍在主菜单，请自行选择「继续」。出现「正在接入牌局」可手动完成当前选择。看到「AI 暂停」时请自行操作，不要为测试放弃旧局。结束后双击 [trial.cmd](trial.cmd)，输入 3 查看真实记录。没有记录时不会显示演示局。完整铁甲模型体验建议等现有对局结束后用普通随机局。
 
 ## 安装与启动
 
-1. 退出游戏和 ModTheSpire。在原工作区双击 [install-advice.cmd](install-advice.cmd)。脚本使用现成私有构建，检测游戏、模组文件和加载器清单。成功时显示 Profile OK。若实际 Windows 目录拒绝写入，请保留错误信息，在具备该目录写入权限的本机账户下再执行。无需改动存档。
+1. 退出游戏和 ModTheSpire。在项目目录双击 [install-advice.cmd](install-advice.cmd)。脚本使用现成私有构建，检测游戏、模组文件和加载器清单。成功时显示 Profile OK。若实际 Windows 目录拒绝写入，请保留错误信息，在具备该目录写入权限的本机账户下再执行。无需改动存档。
 2. 从 Steam 选择《杀戮尖塔》→ Play with Mods。若加载器首次初始化后重置列表，关闭加载器，先按下文 check 核对。确认选中 **SpireInsight - Advice Only**，只有 BaseMod、CommunicationMod 与 SpireInsight 三个条目。不要同时载入其他顾问、自动操作程序或原版顾问包。
 3. 选择普通随机局，建议用独立的空白游戏档案测试铁甲战士。游戏正常进度会由游戏自行保存。若已有进行中的对局，不要用新开局覆盖它。首次测试只需要你自己手动操作，等待建议出现。F8 控制显示。F9、F10、P、F11 没有顾问操作功能。隐藏面板仍会记录，退出带模组运行或改用原版启动可停止采集。
 4. 手动到达一个篝火，在作出选择前等建议出现。结束或退出游戏后双击 [review-steam.cmd](review-steam.cmd)。它在本机生成最新接入区段的中文 HTML。先写建议摘要，再在独立进程逐项校验及推演，三分钟超时或异常时保留摘要。若接入多次，按文件时间和起始楼层选择目标记录。未取得真实数据时不会用模型案例填充。
@@ -44,7 +64,7 @@
 
 ## 纯建议的边界
 
-- Java 适配层只向 CommunicationMod 排队 state 与 wait。移除单步、自动接管、延迟控制、自动继续、奖励点击、朝向修改、传送门和成就相关补丁。编译成品 SHA-256 固定为 ec90fa68b5b49744ed26db7a6652422e62b8f9e1fc4808d8030909dd51369548。
+- Java 适配层只向 CommunicationMod 排队 state 与 wait。移除单步、自动接管、延迟控制、自动继续、奖励点击、朝向修改、传送门和成就相关补丁。编译成品 SHA-256 固定为 2bee69957e060ac7f71c27ec5aa74674ead100d772705a1e54d7ee8acf48099b。
 - Worker 删除两处自动发送分支，清理传入的 autoplay 标志，底层 Link.send 再做完整字符串白名单。测试显式注入自动信号，实际 Live.send 仅输出两次 state，收到玩家状态变化后继续跟随。这个约束只覆盖本助手，不能约束用户另行加载的模组。
 - 真实模式每次附加单独写入 records。记录行动前可见状态和建议，操作由后续状态推定。多解、合并上报和未观察到的动作不算分歧。运行日志、原始消息、局部基点、随机流和快照可能含私人信息，全部留在 private 下。HTML 只显示白名单观察和推演证据，个人牌组与决策仍属私人资料。
 - 篝火完整重放限铁甲战士可还原的唯一输入，四对新世界、限 16 步，另核对改变生命后的策略。其他有模型建议且唯一推定的分歧尝试保存行动前镜像，报告默认处理前 12 份，每份两对、限 12 步。快照读取与解压各限 8 MiB，前缀限 10000 步。拒绝镜像、输入、手牌、牌组、资源等不一致的节点。地图候选和商店细项依赖采集时同步。斩杀规则覆盖沿用当时记录。缺失、掩码外动作和不支持的局面可能只有摘要。
