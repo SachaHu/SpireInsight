@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpireInsight · 决策实验室</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="coach-panel.css"></head>
+<body>
+<header><div class="wrap bar"><strong class="brand"><svg width="29" height="34" viewBox="0 0 30 34" aria-hidden="true"><path fill="#f4af5d" d="M15 1 19 16 24 12 30 31 15 24 0 31 7 12 11 16Z"/><path fill="#122928" d="M15 12 19 23 15 21 11 23Z"/></svg>SpireInsight</strong>
+<nav aria-label="工作台"><button data-view="lab" aria-pressed="true">决策实验室</button><button data-view="practice">先判断</button><button data-view="replay">对局复盘</button><button data-view="research">策略研究</button></nav>
+<span class="engine">●　pi3c10　/　CPU</span></div></header>
+<main class="wrap">
+<div id="notice" role="status" hidden><span></span><button id="cancel">取消计算</button></div>
+<section id="lab">
+<div class="hero">
+<div><small>ACT 01　 /　 第 7 层　 ·　 篝火</small>
+<h1>这一站，休息还是升级？</h1>
+<p>铁甲战士　 ·　 A20H　 ·　 种子 42　 ·　 模型生成对局</p></div>
+<svg viewBox="0 0 440 160" aria-hidden="true">
+<defs><radialGradient id="halo"><stop stop-color="#ef8845" stop-opacity=".7"/><stop offset="1" stop-color="#f69d55" stop-opacity="0"/></radialGradient>
+<g id="fir"><path d="M0 0 -10 27 -5 24 -15 42 -9 40 -20 61 20 61 9 40 15 42 5 24 10 27Z"/></g></defs>
+<circle cx="303" cy="61" r="41" fill="#e4cc93"/>
+<path fill="#456663" d="M0 140 95 67 130 89 195 34 244 86 291 66 309 72 389 14 440 55V160H0"/>
+<path fill="#8da498" d="m150 72 45-38 28 29-30-13-9 14-2-9zm195-26 44-32 41 33-40-17-4 12-5-10z"/>
+<path fill="#23423f" d="M0 160 109 91 193 118 264 89 330 106 440 46V160"/>
+<g fill="#102928"><use href="#fir" transform="translate(130 75) scale(1.3)"/><use href="#fir" x="160" y="98"/><use href="#fir" transform="translate(407 14) scale(2)"/><use href="#fir" transform="translate(366 62) scale(1.5)"/><use href="#fir" x="327" y="85"/>
+<path d="M25 160Q165 115 246 127T440 112V160"/></g>
+<circle cx="246" cy="108" r="71" fill="url(#halo)"/>
+<path fill="#fa7541" d="M245 129Q219 127 229 95L237 106Q234 91 252 68Q247 88 257 98L263 88Q276 126 245 129"/>
+<path fill="#ffdf83" d="M245 128Q229 119 244 99L246 110 254 100Q264 125 245 128"/>
+<path stroke="#b37850" stroke-width="7" stroke-linecap="round" d="m224 125 46 11m-47 0 45-11"/>
+<path stroke="#ffbe68" stroke-width="3" d="m238 74-2-5m28-12 2-5m-6 25 1-3m-35 10-2-3"/></svg></div>
+<div class="layout">
+<article class="controls"><div class="row"><h2>修改局面</h2><button id="reset" class="link">↺ 恢复原局</button></div>
+<div class="row"><label for="hp">当前生命</label><div><input id="hp" type="number" min="1" max="75" value="40"> / 75</div></div>
+<input id="slider" aria-label="调节生命" type="range" min="1" max="75" value="40">
+<div class="presets"><button data-hp="40">40 血</button><button data-hp="41">41 血</button><button data-hp="73">原始 73 血</button></div>
+<label for="card">提前升级一张牌</label><select id="card"><option value="base">不改牌组</option></select>
+<details><summary>查看原始牌组 · 16 张</summary><p id="deck"></p></details>
+<button class="primary" id="scan">用本机模型重新扫描</button>
+<p id="origin" class="hint"></p></article>
+<article><div class="row"><h2>策略偏好</h2><small>选择概率 ≠ 胜率</small></div>
+<div id="policies" aria-live="polite"></div>
+<div class="row"><h3>生命值与升级偏好</h3><small><i></i>实验　<i class="gray"></i>原牌组</small></div>
+<div id="graph"></div><div id="flips"></div>
+</article></div>
+<article id="lesson"><div class="row"><h2>如何理解这次选择</h2><button class="link" id="ask">按当前条件追问 ↗</button></div><select id="topic" aria-label="追问主题"><option value="threshold">什么条件会让选择翻转？</option><option value="control">只改这一张牌，影响有多大？</option><option value="preference">当前偏好能说明什么？</option></select><div id="teaching"></div></article>
+<article><div class="row"><h2>如果强制选择另一条路</h2><button id="roll" class="primary">推演下一战 · 4 对</button></div>
+<div id="paired"></div></article>
+<details><summary>本次实验 · 逐点证据与模型摘要</summary><pre id="raw"></pre></details>
+</section>
+<section id="practice" hidden></section><section id="replay" hidden></section><section id="research" hidden></section>
+<footer>SpireInsight　 /　 离线决策研究　 ·　 Apotheosis 1.8.1　 ·　 贪心策略　 ·　 无真人记录</footer>
+</main>
+<template id="coach-panel-template">
+  <aside id="coach-panel" class="coach-panel" aria-labelledby="coach-title" hidden>
+    <header class="coach-header">
+      <div><h2 id="coach-title">AI 教练</h2><p class="coach-context"></p></div>
+      <button type="button" class="coach-close" aria-label="收起 AI 教练">×</button>
+    </header>
+    <p class="coach-disclosure">点击发送后，问题、本节点最近对话、可见局面摘要（含营火可升级卡牌）和工具结果会发送给配置的模型服务商。每次提问最多发出 3 次 API 请求，可能计费。</p>
+    <div class="coach-chat" role="log" aria-label="教练对话" aria-live="polite"></div>
+    <form class="coach-form">
+      <label for="coach-question">询问这个决策</label>
+      <textarea id="coach-question" maxlength="800" rows="3" required placeholder="例如，先出另一张牌会怎样？"></textarea>
+      <div class="coach-actions">
+        <button type="submit" class="primary" disabled>发送</button>
+        <button type="button" class="coach-cancel" hidden>停止等待</button>
+      </div>
+      <p class="coach-status" role="status"></p>
+    </form>
+  </aside>
+</template>
+<script src="lessons.js"></script><script src="coach-panel.js"></script><script src="app.js"></script></body></html>

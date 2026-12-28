@@ -1,0 +1,2024 @@
+{
+ "spec": {
+  "runtime": {
+   "engine": "1.8.1",
+   "engine_sha256": "0c077452f4bb0da78369b62cc46652529139408521a110ed5d12a1e0ec049c90",
+   "numpy": "2.5.5",
+   "policy_code_sha256": "a66540a13b79a293fce1e645e0f3caf2e64e11a69e5bace3a37b1ffff0552ecf",
+   "model": "pi3c10",
+   "model_sha256": "c2013b6a9f78f9ae303b4f5d781064c20a7915caa0cbe88c8f6d22eff7f91a65",
+   "model_metadata_sha256": "226ba17115712bf5419be34117cd9790858f21f42f86ebe576f33b794f029cfd"
+  },
+  "source": "56982279097641ce000a55f4789e1ab6",
+  "worlds": [
+   "11084838388779983920",
+   "9226360105684942452",
+   "8237679863683070467"
+  ],
+  "columns": [
+   "hp",
+   "explicit_uses",
+   "net_relics"
+  ]
+ },
+ "pairs": {
+  "True/11084838388779983920": {
+   "elite": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "ELITE",
+      "enemies": [
+       "SlaverBlue",
+       "SlaverBoss",
+       "SlaverRed"
+      ],
+      "node": [
+       37
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       44
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Sentry",
+       "SphericGuardian"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       56
+      ]
+     }
+    ],
+    "actions": [
+     208,
+     1,
+     15,
+     81,
+     71,
+     1,
+     8,
+     8,
+     1,
+     23,
+     22,
+     15,
+     2,
+     16,
+     22,
+     16,
+     2,
+     207,
+     207,
+     122,
+     239,
+     207,
+     207,
+     239,
+     207,
+     8,
+     1,
+     112,
+     2,
+     1,
+     2,
+     15,
+     24,
+     8,
+     29,
+     3,
+     15,
+     36,
+     22,
+     1,
+     57,
+     15,
+     23,
+     23,
+     37,
+     30,
+     2,
+     57,
+     30,
+     2,
+     207,
+     121,
+     239,
+     207,
+     207,
+     239
+    ],
+    "potions": [
+     [
+      3,
+      23,
+      "USE_POTION",
+      "Fire Potion"
+     ],
+     [
+      4,
+      23,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 47,
+     "max_hp": 75,
+     "gold": 211,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Bronze Scales",
+      "Lizard Tail"
+     ],
+     "belt": [],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel",
+      "Fire Potion"
+     ],
+     "kind": "map"
+    }
+   },
+   "rest": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       35
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "ELITE",
+      "enemies": [
+       "SlaverBlue",
+       "SlaverBoss",
+       "SlaverRed"
+      ],
+      "node": [
+       42
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Sentry",
+       "SphericGuardian"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       56
+      ]
+     }
+    ],
+    "actions": [
+     207,
+     207,
+     239,
+     207,
+     3,
+     71,
+     15,
+     0,
+     29,
+     1,
+     1,
+     4,
+     1,
+     0,
+     29,
+     22,
+     57,
+     32,
+     53,
+     43,
+     112,
+     0,
+     16,
+     2,
+     0,
+     29,
+     0,
+     9,
+     30,
+     207,
+     207,
+     122,
+     239,
+     207,
+     8,
+     1,
+     112,
+     8,
+     2,
+     2,
+     0,
+     15,
+     24,
+     0,
+     8,
+     29,
+     22,
+     3,
+     0,
+     36,
+     29,
+     37,
+     1,
+     15,
+     43,
+     0,
+     23,
+     8,
+     2,
+     22,
+     0,
+     9,
+     16,
+     30,
+     22,
+     9,
+     207,
+     121,
+     239,
+     207,
+     207,
+     239
+    ],
+    "potions": [
+     [
+      5,
+      24,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 23,
+     "max_hp": 75,
+     "gold": 211,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Bronze Scales",
+      "Lizard Tail"
+     ],
+     "belt": [
+      "Fire Potion"
+     ],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel",
+      "Fire Potion"
+     ],
+     "kind": "map"
+    }
+   },
+   "path_match": false,
+   "enemy_match": false,
+   "route_delta": [
+    24,
+    1,
+    0
+   ]
+  },
+  "True/9226360105684942452": {
+   "elite": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "ELITE",
+      "enemies": [
+       "SlaverBlue",
+       "SlaverBoss",
+       "SlaverRed"
+      ],
+      "node": [
+       37
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       44
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Cultist",
+       "Chosen"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       58
+      ]
+     }
+    ],
+    "actions": [
+     208,
+     22,
+     1,
+     81,
+     18,
+     0,
+     36,
+     22,
+     8,
+     1,
+     16,
+     2,
+     0,
+     8,
+     8,
+     9,
+     8,
+     112,
+     0,
+     1,
+     16,
+     16,
+     208,
+     121,
+     207,
+     239,
+     207,
+     207,
+     239,
+     207,
+     22,
+     22,
+     36,
+     1,
+     44,
+     23,
+     9,
+     0,
+     15,
+     15,
+     0,
+     29,
+     29,
+     22,
+     2,
+     0,
+     1,
+     15,
+     50,
+     65,
+     0,
+     37,
+     43,
+     1,
+     2,
+     0,
+     16,
+     30,
+     23,
+     239,
+     208,
+     208,
+     239
+    ],
+    "potions": [
+     [
+      3,
+      23,
+      "USE_POTION",
+      "Fire Potion"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 72,
+     "max_hp": 75,
+     "gold": 229,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Oddly Smooth Stone"
+     ],
+     "belt": [
+      "EssenceOfSteel",
+      "GamblersBrew"
+     ],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel",
+      "Fire Potion"
+     ],
+     "kind": "map"
+    }
+   },
+   "rest": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       35
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "ELITE",
+      "enemies": [
+       "SlaverBlue",
+       "SlaverBoss",
+       "SlaverRed"
+      ],
+      "node": [
+       42
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Cultist",
+       "Chosen"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       58
+      ]
+     }
+    ],
+    "actions": [
+     207,
+     207,
+     239,
+     207,
+     29,
+     1,
+     71,
+     0,
+     22,
+     1,
+     18,
+     81,
+     8,
+     8,
+     9,
+     16,
+     9,
+     0,
+     29,
+     22,
+     16,
+     2,
+     207,
+     239,
+     207,
+     15,
+     8,
+     111,
+     22,
+     2,
+     9,
+     29,
+     1,
+     15,
+     30,
+     36,
+     30,
+     2,
+     15,
+     1,
+     15,
+     29,
+     37,
+     23,
+     16,
+     30,
+     22,
+     8,
+     37,
+     37,
+     37,
+     239,
+     208,
+     208,
+     239
+    ],
+    "potions": [
+     [
+      6,
+      24,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ],
+     [
+      11,
+      24,
+      "USE_POTION",
+      "Fire Potion"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 68,
+     "max_hp": 75,
+     "gold": 229,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Oddly Smooth Stone"
+     ],
+     "belt": [
+      "GamblersBrew"
+     ],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel",
+      "Fire Potion"
+     ],
+     "kind": "map"
+    }
+   },
+   "path_match": false,
+   "enemy_match": false,
+   "route_delta": [
+    4,
+    -1,
+    0
+   ]
+  },
+  "True/8237679863683070467": {
+   "elite": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "ELITE",
+      "enemies": [
+       "BookOfStabbing"
+      ],
+      "node": [
+       37
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       44
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Snecko"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       56
+      ]
+     }
+    ],
+    "actions": [
+     208,
+     1,
+     1,
+     71,
+     0,
+     1,
+     23,
+     1,
+     22,
+     22,
+     0,
+     1,
+     23,
+     15,
+     2,
+     0,
+     1,
+     16,
+     1,
+     116,
+     8,
+     15,
+     1,
+     2,
+     0,
+     16,
+     207,
+     207,
+     122,
+     239,
+     207,
+     207,
+     239,
+     207,
+     22,
+     15,
+     2,
+     0,
+     8,
+     0,
+     29,
+     22,
+     0,
+     1,
+     1,
+     30,
+     9,
+     0,
+     29,
+     1,
+     8,
+     9,
+     0,
+     29,
+     37,
+     23,
+     239,
+     207,
+     207,
+     239
+    ],
+    "potions": [
+     [
+      3,
+      23,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 55,
+     "max_hp": 75,
+     "gold": 232,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Question Card",
+      "MealTicket"
+     ],
+     "belt": [
+      "Strength Potion",
+      "Fire Potion"
+     ],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel",
+      "Fire Potion"
+     ],
+     "kind": "map"
+    }
+   },
+   "rest": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       35
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "ELITE",
+      "enemies": [
+       "BookOfStabbing"
+      ],
+      "node": [
+       42
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Snecko"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       56
+      ]
+     }
+    ],
+    "actions": [
+     207,
+     207,
+     239,
+     207,
+     22,
+     113,
+     1,
+     1,
+     71,
+     2,
+     0,
+     1,
+     16,
+     0,
+     22,
+     29,
+     43,
+     50,
+     36,
+     44,
+     0,
+     9,
+     30,
+     15,
+     0,
+     9,
+     207,
+     207,
+     122,
+     239,
+     207,
+     22,
+     15,
+     2,
+     0,
+     8,
+     0,
+     29,
+     22,
+     0,
+     1,
+     1,
+     30,
+     9,
+     0,
+     29,
+     1,
+     8,
+     9,
+     0,
+     29,
+     37,
+     23,
+     239,
+     207,
+     207,
+     239
+    ],
+    "potions": [
+     [
+      8,
+      24,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 48,
+     "max_hp": 75,
+     "gold": 232,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Question Card",
+      "MealTicket"
+     ],
+     "belt": [
+      "Strength Potion",
+      "Fire Potion"
+     ],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel",
+      "Fire Potion"
+     ],
+     "kind": "map"
+    }
+   },
+   "path_match": false,
+   "enemy_match": false,
+   "route_delta": [
+    7,
+    0,
+    0
+   ]
+  },
+  "False/11084838388779983920": {
+   "elite": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "ELITE",
+      "enemies": [
+       "SlaverBlue",
+       "SlaverBoss",
+       "SlaverRed"
+      ],
+      "node": [
+       37
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       44
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Sentry",
+       "SphericGuardian"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       56
+      ]
+     }
+    ],
+    "actions": [
+     208,
+     1,
+     15,
+     0,
+     15,
+     1,
+     8,
+     8,
+     0,
+     29,
+     15,
+     1,
+     18,
+     0,
+     22,
+     115,
+     22,
+     50,
+     207,
+     207,
+     122,
+     239,
+     207,
+     207,
+     239,
+     207,
+     8,
+     1,
+     112,
+     8,
+     2,
+     2,
+     0,
+     71,
+     15,
+     24,
+     8,
+     29,
+     3,
+     15,
+     36,
+     22,
+     1,
+     57,
+     15,
+     23,
+     23,
+     2,
+     2,
+     22,
+     44,
+     2,
+     9,
+     2,
+     207,
+     121,
+     239,
+     207,
+     207,
+     239
+    ],
+    "potions": [
+     [
+      33,
+      25,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 40,
+     "max_hp": 75,
+     "gold": 211,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Bronze Scales",
+      "Lizard Tail"
+     ],
+     "belt": [],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel"
+     ],
+     "kind": "map"
+    }
+   },
+   "rest": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       35
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "ELITE",
+      "enemies": [
+       "SlaverBlue",
+       "SlaverBoss",
+       "SlaverRed"
+      ],
+      "node": [
+       42
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Sentry",
+       "SphericGuardian"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       56
+      ]
+     }
+    ],
+    "actions": [
+     207,
+     207,
+     239,
+     207,
+     4,
+     71,
+     15,
+     29,
+     8,
+     1,
+     4,
+     1,
+     29,
+     22,
+     57,
+     32,
+     53,
+     43,
+     112,
+     16,
+     2,
+     29,
+     37,
+     9,
+     208,
+     122,
+     207,
+     239,
+     207,
+     8,
+     1,
+     112,
+     8,
+     2,
+     2,
+     15,
+     24,
+     8,
+     29,
+     22,
+     3,
+     36,
+     29,
+     1,
+     15,
+     50,
+     23,
+     23,
+     8,
+     2,
+     22,
+     9,
+     16,
+     8,
+     58,
+     16,
+     37,
+     207,
+     121,
+     239,
+     207,
+     207,
+     239
+    ],
+    "potions": [
+     [
+      5,
+      24,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 23,
+     "max_hp": 75,
+     "gold": 211,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Bronze Scales",
+      "Lizard Tail"
+     ],
+     "belt": [],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel"
+     ],
+     "kind": "map"
+    }
+   },
+   "path_match": false,
+   "enemy_match": false,
+   "route_delta": [
+    17,
+    0,
+    0
+   ]
+  },
+  "False/9226360105684942452": {
+   "elite": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "ELITE",
+      "enemies": [
+       "SlaverBlue",
+       "SlaverBoss",
+       "SlaverRed"
+      ],
+      "node": [
+       37
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       44
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Cultist",
+       "Chosen"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       58
+      ]
+     }
+    ],
+    "actions": [
+     208,
+     22,
+     1,
+     11,
+     71,
+     36,
+     22,
+     32,
+     4,
+     2,
+     8,
+     16,
+     1,
+     1,
+     8,
+     31,
+     2,
+     2,
+     208,
+     121,
+     207,
+     239,
+     207,
+     207,
+     239,
+     207,
+     22,
+     22,
+     36,
+     1,
+     44,
+     23,
+     9,
+     15,
+     15,
+     29,
+     29,
+     2,
+     15,
+     1,
+     15,
+     50,
+     65,
+     37,
+     30,
+     1,
+     44,
+     1,
+     15,
+     2,
+     1,
+     23,
+     239,
+     208,
+     207,
+     239
+    ],
+    "potions": [
+     [
+      4,
+      23,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 56,
+     "max_hp": 75,
+     "gold": 229,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Oddly Smooth Stone",
+      "MealTicket"
+     ],
+     "belt": [
+      "GamblersBrew"
+     ],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel"
+     ],
+     "kind": "map"
+    }
+   },
+   "rest": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       35
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "ELITE",
+      "enemies": [
+       "SlaverBlue",
+       "SlaverBoss",
+       "SlaverRed"
+      ],
+      "node": [
+       42
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Cultist",
+       "Chosen"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       58
+      ]
+     }
+    ],
+    "actions": [
+     207,
+     207,
+     239,
+     207,
+     29,
+     1,
+     0,
+     22,
+     1,
+     18,
+     71,
+     25,
+     8,
+     8,
+     16,
+     9,
+     0,
+     29,
+     22,
+     17,
+     2,
+     9,
+     207,
+     239,
+     207,
+     15,
+     8,
+     111,
+     22,
+     2,
+     9,
+     29,
+     1,
+     15,
+     30,
+     36,
+     30,
+     2,
+     15,
+     1,
+     15,
+     29,
+     37,
+     23,
+     16,
+     30,
+     22,
+     8,
+     37,
+     37,
+     37,
+     239,
+     208,
+     208,
+     239
+    ],
+    "potions": [
+     [
+      10,
+      24,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 68,
+     "max_hp": 75,
+     "gold": 229,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Oddly Smooth Stone"
+     ],
+     "belt": [
+      "GamblersBrew"
+     ],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel"
+     ],
+     "kind": "map"
+    }
+   },
+   "path_match": false,
+   "enemy_match": false,
+   "route_delta": [
+    -12,
+    0,
+    1
+   ]
+  },
+  "False/8237679863683070467": {
+   "elite": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "ELITE",
+      "enemies": [
+       "BookOfStabbing"
+      ],
+      "node": [
+       37
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       44
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Snecko"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       56
+      ]
+     }
+    ],
+    "actions": [
+     208,
+     1,
+     1,
+     71,
+     1,
+     23,
+     1,
+     22,
+     22,
+     22,
+     1,
+     2,
+     9,
+     1,
+     1,
+     117,
+     15,
+     9,
+     15,
+     1,
+     16,
+     16,
+     207,
+     207,
+     122,
+     239,
+     207,
+     207,
+     239,
+     207,
+     22,
+     15,
+     2,
+     8,
+     29,
+     22,
+     1,
+     1,
+     30,
+     9,
+     29,
+     1,
+     8,
+     9,
+     29,
+     37,
+     23,
+     239,
+     207,
+     207,
+     239
+    ],
+    "potions": [
+     [
+      3,
+      23,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 55,
+     "max_hp": 75,
+     "gold": 232,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Question Card",
+      "MealTicket"
+     ],
+     "belt": [
+      "Strength Potion"
+     ],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel"
+     ],
+     "kind": "map"
+    }
+   },
+   "rest": {
+    "path": [
+     {
+      "floor": 22,
+      "room": "SHOP",
+      "enemies": [],
+      "node": [
+       29
+      ]
+     },
+     {
+      "floor": 23,
+      "room": "REST",
+      "enemies": [],
+      "node": [
+       35
+      ]
+     },
+     {
+      "floor": 24,
+      "room": "ELITE",
+      "enemies": [
+       "BookOfStabbing"
+      ],
+      "node": [
+       42
+      ]
+     },
+     {
+      "floor": 25,
+      "room": "MONSTER",
+      "enemies": [
+       "Snecko"
+      ],
+      "node": [
+       50
+      ]
+     },
+     {
+      "floor": 26,
+      "room": "TREASURE",
+      "enemies": [],
+      "node": [
+       56
+      ]
+     }
+    ],
+    "actions": [
+     207,
+     207,
+     239,
+     207,
+     22,
+     113,
+     1,
+     1,
+     71,
+     2,
+     1,
+     16,
+     22,
+     29,
+     43,
+     50,
+     36,
+     44,
+     9,
+     30,
+     15,
+     9,
+     207,
+     207,
+     122,
+     239,
+     207,
+     22,
+     15,
+     2,
+     8,
+     29,
+     22,
+     1,
+     1,
+     30,
+     9,
+     29,
+     1,
+     8,
+     9,
+     29,
+     37,
+     23,
+     239,
+     207,
+     207,
+     239
+    ],
+    "potions": [
+     [
+      8,
+      24,
+      "USE_POTION",
+      "EssenceOfSteel"
+     ]
+    ],
+    "stop": "boundary",
+    "end": {
+     "act": 2,
+     "floor": 26,
+     "hp": 48,
+     "max_hp": 75,
+     "gold": 232,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor",
+      "Question Card",
+      "MealTicket"
+     ],
+     "belt": [
+      "Strength Potion"
+     ],
+     "kind": "map"
+    },
+    "start": {
+     "act": 2,
+     "floor": 22,
+     "hp": 43,
+     "max_hp": 75,
+     "gold": 164,
+     "relics": [
+      "Burning Blood",
+      "Akabeko",
+      "Blood Vial",
+      "PreservedInsect",
+      "Tiny Chest",
+      "Runic Cube",
+      "Anchor"
+     ],
+     "belt": [
+      "EssenceOfSteel"
+     ],
+     "kind": "map"
+    }
+   },
+   "path_match": false,
+   "enemy_match": false,
+   "route_delta": [
+    7,
+    0,
+    0
+   ]
+  }
+ }
+}
